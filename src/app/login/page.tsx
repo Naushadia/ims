@@ -54,9 +54,12 @@ export default function LoginPage() {
 
         <form onSubmit={handleSubmit}>
           <div className="form-group">
-            <label className="form-label">Email</label>
+            <label className="form-label" htmlFor="login-email">Email</label>
             <input
+              id="login-email"
+              name="email"
               type="email"
+              autoComplete="email"
               className="form-input"
               placeholder="admin@ims.local"
               value={email}
@@ -67,9 +70,12 @@ export default function LoginPage() {
           </div>
 
           <div className="form-group">
-            <label className="form-label">Password</label>
+            <label className="form-label" htmlFor="login-password">Password</label>
             <input
+              id="login-password"
+              name="password"
               type="password"
+              autoComplete="current-password"
               className="form-input"
               placeholder="Enter password"
               value={password}
