@@ -15,7 +15,7 @@ export async function POST(request: NextRequest) {
     }
 
     const expectedEmail = (process.env.ADMIN_EMAIL || '').trim().toLowerCase();
-    const expectedHash = process.env.ADMIN_PASSWORD_HASH || '';
+    const expectedHash = (process.env.ADMIN_PASSWORD_HASH || '').trim();
 
     if (!expectedEmail || !expectedHash) {
       return NextResponse.json(
